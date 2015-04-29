@@ -1,4 +1,4 @@
-Purpose
+![testpic](http://vm2.dashif.org/testpic.png)Purpose
 -------
 The purpose of the DASH live simulator is to provide well-controlled live time-synced content for testing.
 
