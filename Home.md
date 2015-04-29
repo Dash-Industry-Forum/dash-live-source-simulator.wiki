@@ -1,4 +1,4 @@
-![testpic](http://vm2.dashif.org/testpic.png)Purpose
+Purpose
 -------
 The purpose of the DASH live simulator is to provide well-controlled live time-synced content for testing.
 
@@ -11,7 +11,7 @@ It provides an infinite source that is synced with the wall clock at the source 
 Time-synced content
 --------------
 The content testpic\_2s shows pictures with a clock and frame number.
-![Test picture](testpic.png)
+![testpic](http://vm2.dashif.org/testpic.png)
 
 The content wraps every hour, and is synchronized with the server clock, so that the content for a
 specific time is made available when the end the corresponding segment has passed.
