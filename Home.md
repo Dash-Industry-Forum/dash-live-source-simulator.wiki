@@ -1,32 +1,26 @@
 Purpose
 -------
-The purpose of the DASH live simulator is to provide well-controlled live time-synced content for testing.
+The purpose of the DASH live simulator is to provide adjustable live time-synced content for testing. It uses VoD DASH content as start and transforms it into live source content. It can be run as an infinite 24/7 service, a time-limited service, a multi-period service etc dependent on the URL.
 
-The main link to the content is [http://vm2.dashif.org/livesim/testpic_2s/Manifest.mpd][testpic_2s_base].
-You can test it directly with Chrome (version>=38), Safari 8, IE 11 (on Windows 8.1) using the the
-[DASH-IF reference player][dashif_player].
-
-It provides an infinite source that is synced with the wall clock at the source side (modulo 1 hour).
 
 Time-synced content
 --------------
-The content testpic\_2s shows pictures with a clock and frame number.
-![testpic](http://vm2.dashif.org/testpic.png)
+The main test content is a 1-hour long VoD test sequence [http://vm2.dashif.org/dash/vod/testpic_2s/Manifest.mpd][testpic_2s_vod]. When transformed to live, the VoD content is synchronized with the wall-clock modulo 1hour, so that the minutes and seconds show the source time. The live source is available in different configurations, but the main 24/7 live service is [http://vm2.dashif.org/livesim/testpic_2s/Manifest.mpd][testpic_2s_base].
+You can test it directly with Chrome (version>=38), Safari 8, IE 11 (on Windows 8.1) using the the
+[DASH-IF reference player][dashif_player].
 
 The content wraps every hour, and is synchronized with the server clock, so that the content for a
 specific time is made available when the end the corresponding segment has passed.
 
-For example, the segment containing the data for 2min to 2min and ss passed a full hour,
-is available at 2min and ss after the hour.
+For example, the segment containing the data for 2min to 2min and 2s passed a full hour,
+is available at 2min and 2s after the hour.
 
 By watching the screen and noting the time and comparing it to a synchronized clock,
 it is possible to measure the delay in the transport and rendering system. It is typically
-longer for longer segments.
+longer for longer segments. This can be seen by using the 6s segment version of the same content (replace 2s with 6s in the URLs).
 
-Options
----------
-
-The test server offers the following features where some are turned on by modifying the URL path to the MPD.
+General features
+----------------
 
 * Live content simulation by providing segments from VoD content in a looped fashion
 * Synchronization with wall-clock, so that a particular media segment is made available at a specific time.
@@ -34,25 +28,31 @@ This can be used for e2e delay estimation, see below.
 * Full control over the bitrate and duration of the segments, since these are preproduced.
 There are thus no surprises due to network problems in the live content stream towards the segmenter.
 * Compliance with DASH264 Interoperability Guidelines
-* Support for many different scenarios by specifying modifiers in the path
-* Support for infinite sessions (no change in the MPD, and no duration set)
+* Feedback on too early or too late segment fetching attempts by explicit text in HTTP 404 return messages
+
+Options
+---------
+
+The test server offers the following features where some are turned on by modifying the URL path to the MPD
 * Support for time-limited services and updated MPD which is configured in the URL
 * Support for configuration of minimumUpdatePeriod, timeShiftBufferDepth
 * Support for periodic services which repeat every 10min or similar.
 * Support for multiple periods and one period that started later that the session.
-* Feedback on too early or too late segment fetching attempts by explicit text in HTTP 404 return messages
 * Disabling of all timing checks of segments by specifying the `all_1` modifier.
-* On the fly multiplexing of audio and video (for eMBMS testing, rather than DASH-IF)
 * Insertion of SCTE-35 ad signaling as emsg messages following the DASH-IF guidelines.
 * Support for client-server time-sync using UTCTiming (head and direct methods). This reduces dash.js startup time.
+* On the fly multiplexing of audio and video (for eMBMS testing, rather than DASH-IF)
 
 Links and usage
 ---------------
 The DASH-IF server is in the Amazon cloud at vm2.dashif.org.
 There is currently only one test sequence, which is 1 hour long and provides a clock.
-It is available with 2s segments in DASH live profile.
+It is available with 2s segments in DASH live profile, and also in a 6s variant.
 The content is available as `http://[serveraddress]/livesim/[contentName]/[Manifest].mpd`
-and, in particular, the 2s source is [http://vm2.dashif.org/livesim/testpic_2s/Manifest.mpd][testpic_2s_base].
+and, in particular, the 2s and 6s versions are available as
+
+* [http://vm2.dashif.org/livesim/testpic_2s/Manifest.mpd][testpic_2s_base]
+* [http://vm2.dashif.org/livesim/testpic_6s/Manifest.mpd][testpic_6s_base]
 
 There are multiple modifiers that can be used. They need to be placed before `/testpic_2s` and are all of the form `/option_n`.
 
@@ -81,7 +81,7 @@ to signal that they are last and that there are no more segments to fetch.
 Note that one can influence the
 `minimumUpdatePeriod`by the parameter `mup_x` in the path and `timeShiftBufferDepth`  by the parameter `tsbd_x`. Here `x` is the value in seconds.
 
-Too facilitate the creation of URLs for timelimited content, there is an online link generator [urlgen.html](urlgen.html).
+To facilitate the creation of URLs for timelimited content, there is an online link generator [urlgen.html](urlgen.html).
 There is also a command-line tool written in Python [generate_dashif_url.py](generate_dashif_url).
 
 Dynamic MPD with static URLs
@@ -135,7 +135,7 @@ The ad timing is the following
 
 * 1 ad per minute, start 10s past full minute
 * 2 ads per minute, start at 10s and 40s past full minute
-* 3 ads per minute, start at 10s, 30s, and 50s past full minute
+* 3 ads per minute, start at 10s, 36s, and 46s past full minute
 
 The presence of such an event-stream is indicated in the manifest.
 
