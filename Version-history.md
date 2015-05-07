@@ -1,3 +1,5 @@
+* 1.0 - May 7, 2015: First public release. Available as http://vm2.dashif.org/livesim/
+   - Changed init segment durations to 0.
 * 0.9.9 - Apr. 29, 2015: First commit to DASH-IF/live-source-simulator Github project.
 
 The following is the change-log for the code as internal MobiTV code.
