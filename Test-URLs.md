@@ -21,7 +21,7 @@ To get the corresponding URLs to the master version, replace livesim-dev with li
 
     http://vm2.dashif.org/livesim-dev/periods_20/testpic_2s/Manifest.mpd
 
-*SCTE35 Ad Splice cues 2 times per minute* **Crashing Chrome for some reason**
+*SCTE35 Ad Splice cues 2 times per minute* [Issue in dash.js reported](https://github.com/Dash-Industry-Forum/dash.js/issues/561)
 
     http://vm2.dashif.org/livesim-dev/scte35_2/testpic_2s/Manifest.mpd 
 
