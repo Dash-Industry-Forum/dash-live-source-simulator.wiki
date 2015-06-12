@@ -17,7 +17,7 @@ To get the corresponding URLs to the master version, replace livesim-dev with li
 
     http://vm2.dashif.org/livesim/modulo_10/testpic_2s/Manifest.mpd 
 
-*A new period every 3 min (20 times/hour)* **Not stable in dash.js**
+*A new period every 3 min (20 times/hour)
 
     http://vm2.dashif.org/livesim/periods_20/testpic_2s/Manifest.mpd
 
