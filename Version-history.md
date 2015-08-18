@@ -1,3 +1,5 @@
+* 1.2 - Aug. 18, 2015: Added support for live subtitles in TTML format. Beyond segment renumbering, the content will also be changed. A tool for generating a sequence of such segments is also provided. Support for choosing the starNr. Added support for running using mod_wsgi and not only mod_python.
+* 1.1 - Jun. 2, 2015: Added snr_ option to control startNumber in manifest. Fixed some bugs with availabilityStartTime and PTO.
 * 1.0 - May 7, 2015: First public release. Available as http://vm2.dashif.org/livesim/
    - Changed init segment durations to 0.
 * 0.9.9 - Apr. 29, 2015: First commit to DASH-IF/live-source-simulator Github project.
