@@ -34,3 +34,9 @@ To get the corresponding URLs to the master version, replace livesim-dev with li
     http://vm2.dashif.org/livesim/snr_200/testpic_2s/Manifest.mpd //startNumber = 200
     http://vm2.dashif.org/livesim/snr_-1/testpic_2s/Manifest.mpd  // No startNumber in manifest (default = 1)
     http://vm2.dashif.org/livesim/snr_1/testpic_2s/Manifest.mpd // startNumber = 1 (explicit)
+
+*Live subtitles (EBU-TT-D format)*
+
+    http://vm2.dashif.org/livesim/testpic_2s/Manifest_stpp.mpd
+    http://vm2.dashif.org/livesim/testpic_2s/multi_subs.mpd
+    http://vm2.dashif.org/livesim/testpic_2s/two_regions.mpd
