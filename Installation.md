@@ -8,7 +8,7 @@ There are normally two versions installed
 
 ## Local installation
 
-You can install the simulator on your own Linux machine. It is a manual installation, but should be straight-forward.
+You can install the simulator on your own Linux machine. It is a manual installation, but should be straight-forward. The following paths for Apache configuration are for CentOS and Amazon Linux AMI.
 
 ### Requirements:
 
