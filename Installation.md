@@ -92,4 +92,4 @@ Sample content is available at [http://vm2.dashif.org/dash/vod/](http://vm2.dash
 Sample configurations are available at [http://vm2.dashif.org/dash/vod_configs/](http://vm2.dashif.org/dash/vod_configs/)
 
 ### Test server
-DASH-IF is hosting servers as http://vm2.dashif.org, see [test URLs](./Test-URLs).
+DASH-IF is hosting a server as http://vm2.dashif.org, see [test URLs](./Test-URLs).
