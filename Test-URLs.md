@@ -20,7 +20,7 @@ Here are some example URLs to the live simulator running on the the DASH-IF serv
 
     http://vm2.dashif.org/livesim/periods_20/testpic_2s/Manifest.mpd
 
-* New period every 1 min (60 times/hour) with period-continuity signaled
+*New period every 1 min (60 times/hour) with period-continuity signaled*
 
     http://vm2.dashif.org/livesim/periods_20/continuous_1/testpic_2s/Manifest.mpd
 
@@ -44,7 +44,7 @@ Here are some example URLs to the live simulator running on the the DASH-IF serv
     http://vm2.dashif.org/livesim/testpic_2s/multi_subs.mpd
     http://vm2.dashif.org/livesim/testpic_2s/two_regions.mpd
 
-* Mixed segment length (6s for audio and 2s for video)
+*Mixed segment length (6s for audio and 2s for video)*
 
     http://vm2.dashif.org/livesim/testpic_6s/mixeddur.mpd
 
