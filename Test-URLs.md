@@ -1,5 +1,4 @@
-Here are some example URLs to the dev-version of the live simulator running on the the DASH-IF server.
-To get the corresponding URLs to the master version, replace livesim-dev with livesim.
+Here are some example URLs to the live simulator running on the the DASH-IF server vm2.dashif.org
 
 *Basic 24/7* 
 
@@ -21,6 +20,10 @@ To get the corresponding URLs to the master version, replace livesim-dev with li
 
     http://vm2.dashif.org/livesim/periods_20/testpic_2s/Manifest.mpd
 
+* New period every 1 min (60 times/hour) with period-continuity signaled
+
+    http://vm2.dashif.org/livesim/periods_20/continuous_1/testpic_2s/Manifest.mpd
+
 *SCTE35 Ad Splice cues 2 times per minute*
 
     http://vm2.dashif.org/livesim/scte35_2/testpic_2s/Manifest.mpd 
@@ -40,3 +43,18 @@ To get the corresponding URLs to the master version, replace livesim-dev with li
     http://vm2.dashif.org/livesim/testpic_2s/Manifest_stpp.mpd
     http://vm2.dashif.org/livesim/testpic_2s/multi_subs.mpd
     http://vm2.dashif.org/livesim/testpic_2s/two_regions.mpd
+
+* Mixed segment length (6s for audio and 2s for video)
+
+    http://vm2.dashif.org/livesim/testpic_6s/mixeddur.mpd
+
+### HTTPS
+All urls work with https as well in which case internal URLs in the MPD also use the https protocol.
+
+### dev
+A development version of the live server is running. It is accessible as
+
+     http://vm2.dashif.org/livesim-dev/...
+
+and provides the same content.
+
