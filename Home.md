@@ -142,7 +142,11 @@ The presence of such an event-stream is indicated in the manifest.
 UTCTiming
 ---------
 By specifying utc_head, utc_direct or a combination like utc_direct-head extra information will be added in the MPD
-to provide the timing information. This is used by the dash.js to get a shorter startup time.
+to provide the timing information. This is used by the dash.js to get a shorter startup time. The following UTC timing information are supported:
+* utc_head
+* utc_direct
+* utc_ntp
+* utc_sntp
 
 Multiplexed Content
 -------------------
