@@ -48,9 +48,34 @@ Here are some example URLs to the live simulator running on the the DASH-IF serv
 
     http://vm2.dashif.org/livesim/testpic_6s/mixeddur.mpd
 
-*Period accessed via xlink (6 periods per hours, out of which 2 periods are  xlink) *
+*Period accessed via xlink (6 periods per hours, out of which 2 periods are accessed via xlink).*
 
-    http://vm2.dashif.org/livesim-dev/periods_6/xlink_2/testpic_6s/Manifest.mpd
+    http://vm2.dashif.org/livesim-dev/periods_6/xlink_2/testpic_2s/Manifest.mpd
+
+*Ad insertion using xlink (Case-1). Normal ad insertion, where xlinks refer to a remote period that contains on-demand ad.*
+
+    http://vm2.dashif.org/livesim-dev/periods_6/xlink_2/insertad_1/testpic_2s/Manifest.mpd
+
+*Ad insertion using xlink (Case-2). Ad insertion, where xlinks refer to a remote entity that contains two periods (of on-demand ad).*
+
+    http://vm2.dashif.org/livesim-dev/periods_6/xlink_2/insertad_2/testpic_2s/Manifest.mpd
+
+*Ad insertion using xlink (Case-3). Ad insertion, the xlinks will refer to a remote entity that in turn refers to another remote entity.*
+
+    http://vm2.dashif.org/livesim-dev/periods_6/xlink_2/insertad_3/testpic_2s/Manifest.mpd
+
+*Ad insertion using xlink (Case-4). Ad insertion, the xlinks will refer to a remote entity that returns 404.*
+
+    http://vm2.dashif.org/livesim-dev/periods_6/xlink_2/insertad_4/testpic_2s/Manifest.mpd
+
+*Ad insertion using xlink (Case-5). Similar to Case-1, but the in-MPD periods will have a default content.*
+
+    http://vm2.dashif.org/livesim-dev/periods_6/xlink_2/insertad_4/testpic_2s/Manifest.mpd
+
+*Early terminated period. 6 periods per hour, out of which 2 are early terminated periods. The duration of the early terminated period is 10 seconds.*
+
+    http://vm2.dashif.org/livesim-dev/periods_6/etp_2/etpDuration_10/testpic_2s/Manifest.mpd
+
 
 ### HTTPS
 All urls work with https as well in which case internal URLs in the MPD also use the https protocol.
