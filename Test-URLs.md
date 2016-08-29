@@ -48,6 +48,10 @@ Here are some example URLs to the live simulator running on the the DASH-IF serv
 
     http://vm2.dashif.org/livesim/testpic_6s/mixeddur.mpd
 
+*Period accessed via xlink (6 periods per hours, out of which 2 periods are  xlink) *
+
+    http://vm2.dashif.org/livesim-dev/periods_6/xlink_2/testpic_6s/Manifest.mpd
+
 ### HTTPS
 All urls work with https as well in which case internal URLs in the MPD also use the https protocol.
 
