@@ -76,6 +76,17 @@ Here are some example URLs to the live simulator running on the the DASH-IF serv
 
     http://vm2.dashif.org/livesim-dev/periods_60/etp_30/etpDuration_10/testpic_2s/Manifest.mpd
 
+*Basic 24/7, but instead of starting from a live edge, the DASH client should start from a given UTC time. This time is specified using the POSIX clock with t parameter as below.* 
+
+    http://vm2.dashif.org/livesim/testpic_2s/Manifest.mpd#t=posix:1465406946
+
+*Basic 24/7, start from live edge, specified using the POSIX clock.* 
+
+    http://vm2.dashif.org/livesim/testpic_2s/Manifest.mpd#t=posix:now
+
+*Basic 24/7, but instead of starting from a live edge, play the stream range from Wed, 21 Jan 2015 20:04:05 GMT to Wed, 21 Jan 2015 23:44:33 GMT. This is specified using POSIX clock.* 
+
+    http://vm2.dashif.org/livesim/testpic_2s/Manifest.mpd#t=posix:1421870645,1421883873
 
 ### HTTPS
 All urls work with https as well in which case internal URLs in the MPD also use the https protocol.
