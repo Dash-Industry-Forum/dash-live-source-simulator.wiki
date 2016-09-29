@@ -1,8 +1,12 @@
 Here are some example URLs to the live simulator running on the the DASH-IF server vm2.dashif.org
 
-*Basic 24/7* 
+*Basic 24/7 ($Number$-template)* 
 
     http://vm2.dashif.org/livesim/testpic_2s/Manifest.mpd
+
+*Basic 24/7 SegmentTimeline*
+
+    http://vm2.dashif.org/livesim/segtimeline_1/testpic_2s/Manifest.mpd
 
 *Basic 24/7 with 30min later availabilityStartTime (30min difference on screen)* 
 
@@ -50,31 +54,31 @@ Here are some example URLs to the live simulator running on the the DASH-IF serv
 
 *Period accessed via xlink (60 periods per hours, out of which 30 periods are accessed via xlink).*
 
-    http://vm2.dashif.org/livesim-dev/periods_60/xlink_30/testpic_2s/Manifest.mpd
+    http://vm2.dashif.org/livesim/periods_60/xlink_30/testpic_2s/Manifest.mpd
 
 *Ad insertion using xlink (Case-1). Normal ad insertion, where xlinks refer to a remote period that contains on-demand ad.*
 
-    http://vm2.dashif.org/livesim-dev/periods_60/xlink_30/insertad_1/testpic_2s/Manifest.mpd
+    http://vm2.dashif.org/livesim/periods_60/xlink_30/insertad_1/testpic_2s/Manifest.mpd
 
 *Ad insertion using xlink (Case-2). Ad insertion, where xlinks refer to a remote entity that contains two periods (of on-demand ad).*
 
-    http://vm2.dashif.org/livesim-dev/periods_60/xlink_30/insertad_2/testpic_2s/Manifest.mpd
+    http://vm2.dashif.org/livesim/periods_60/xlink_30/insertad_2/testpic_2s/Manifest.mpd
 
 *Ad insertion using xlink (Case-3). Ad insertion, the xlinks will refer to a remote entity that in turn refers to another remote entity.*
 
-    http://vm2.dashif.org/livesim-dev/periods_60/xlink_30/insertad_3/testpic_2s/Manifest.mpd
+    http://vm2.dashif.org/livesim/periods_60/xlink_30/insertad_3/testpic_2s/Manifest.mpd
 
 *Ad insertion using xlink (Case-4). Ad insertion, the xlinks will refer to a remote entity that returns 404.*
 
-    http://vm2.dashif.org/livesim-dev/periods_60/xlink_30/insertad_4/testpic_2s/Manifest.mpd
+    http://vm2.dashif.org/livesim/periods_60/xlink_30/insertad_4/testpic_2s/Manifest.mpd
 
 *Ad insertion using xlink (Case-5). Similar to Case-1, but the in-MPD periods will have a default content.*
 
-    http://vm2.dashif.org/livesim-dev/periods_60/xlink_30/insertad_4/testpic_2s/Manifest.mpd
+    http://vm2.dashif.org/livesim/periods_60/xlink_30/insertad_4/testpic_2s/Manifest.mpd
 
 *Early terminated period. 60 periods per hour, out of which 30 are early terminated periods. The duration of the early terminated period is 10 seconds.*
 
-    http://vm2.dashif.org/livesim-dev/periods_60/etp_30/etpDuration_10/testpic_2s/Manifest.mpd
+    http://vm2.dashif.org/livesim/periods_60/etp_30/etpDuration_10/testpic_2s/Manifest.mpd
 
 *Basic 24/7, but instead of starting from a live edge, the DASH client should start from a given UTC time. This time is specified using the POSIX clock with t parameter as below.* 
 
