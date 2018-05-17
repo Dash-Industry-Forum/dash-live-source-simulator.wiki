@@ -28,9 +28,9 @@ The timeoffset_0 is a parameter introduced to keep the reference media time 1970
 
 The URLs above return DASH MPDs using $Number$, but the corresponding  MPDs with SegmentTimeline are also available:
 
-https://vm2.dashif.org/livesim-dev/segtimeline_1/startrel_-60/stoprel_-20/timeoffset_0/testpic_2s/Manifest.mpd
+https://vm2.dashif.org/livesim/segtimeline_1/startrel_-60/stoprel_-20/timeoffset_0/testpic_2s/Manifest.mpd
 
-https://vm2.dashif.org/livesim-dev/segtimeline_1/startrel_-20/stoprel_20/timeoffset_0/testpic_2s/Manifest.mpd
+https://vm2.dashif.org/livesim/segtimeline_1/startrel_-20/stoprel_20/timeoffset_0/testpic_2s/Manifest.mpd
 
 ## Expected player behaviour
 
