@@ -1,4 +1,5 @@
-Here are some example URLs to the live simulator running on the the DASH-IF server vm2.dashif.org
+Here are some example URLs to the live simulator running on the the DASH-IF server vm2.dashif.org.
+All urls work with *https* as well in which case internal URLs in the MPD also use the https protocol.
 
 *Basic 24/7 ($Number$-template)* 
 
@@ -92,13 +93,31 @@ Here are some example URLs to the live simulator running on the the DASH-IF serv
 
     http://vm2.dashif.org/livesim/testpic_2s/Manifest.mpd#t=posix:1421870645,1421883873
 
-### HTTPS
-All urls work with https as well in which case internal URLs in the MPD also use the https protocol.
+*Live with thumbnail images in separate AdaptationSet. Used on scrub bar in dash.js*
+
+    http://vm2.dashif.org/livesim/testpic_2s/Manifest_thumbs.mpd
+
+*Startover interval form now - 20s to now + 20s. SegmentTimeline*
+
+    https://vm2.dashif.org/livesim/segtimeline_1/startrel_-20/stoprel_20/timeoffset_0/testpic_2s/Manifest.mpd
+
+*Startover interval form now - 20s to now + 20s. $Number$ manifest*
+
+    https://vm2.dashif.org/livesim/segtimeline_1/startrel_-20/stoprel_20/timeoffset_0/testpic_2s/Manifest.mpd
+
+
 
 ### dev
-A development version of the live server is running. It is accessible as
+A development version of the live server is running. It may use a later development version and not the latest from master branch. It is accessible as
 
      http://vm2.dashif.org/livesim-dev/...
 
-and provides the same content.
+It may have different features than the master version
 
+### chunked segments
+There is a special branch for generating content with CMAF chunks and delivering them over HTTP/1.1 Chunked Transfer Encoding. There is also a separate livesim instance that runs this version.
+The following stream has 8s segments with 1s chunks.
+
+    https://vm2.dashif.org/livesim-chunked/chunkdur_1/ato_7/testpic4_8s/Manifest300.mpd
+
+The 1s chunk is set by `chunkdur_1`, which accepts floating number so 0.5s chunk duration is possible.
