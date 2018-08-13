@@ -5,7 +5,7 @@ The purpose of the DASH live simulator is to provide adjustable live time-synced
 
 Time-synced content
 --------------
-The main test content is a 1-hour long VoD test sequence [http://livesim.dashif.org/dash/vod/testpic_2s/Manifest.mpd][testpic_2s_vod]. When transformed to live, the VoD content is synchronized with the wall-clock modulo 1hour, so that the minutes and seconds show the source time. The live source is available in different configurations, but the main 24/7 live service is [http://livesim.dashif.org/livesim/testpic_2s/Manifest.mpd][testpic_2s_base].
+The main test content is a 1-hour long VoD test sequence [testpic_2s_vod](http://livesim.dashif.org/dash/vod/testpic_2s/Manifest.mpd). When transformed to live, the VoD content is synchronized with the wall-clock modulo 1hour, so that the minutes and seconds show the source time. The live source is available in different configurations, but the main 24/7 live service is [http://livesim.dashif.org/livesim/testpic_2s/Manifest.mpd][testpic_2s_base].
 You can test it directly with Chrome (version>=38), Safari 8, IE 11 (on Windows 8.1, Windows 10), Edge using the the [DASH-IF reference player][dashif_player].
 
 The content wraps every hour, and is synchronized with the server clock, so that the content for a
