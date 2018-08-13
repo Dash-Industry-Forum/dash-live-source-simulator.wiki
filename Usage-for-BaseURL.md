@@ -18,4 +18,4 @@ The behavior is as following:
 * The behavior of the second BaseURL with pattern baseurl_d10_u20 is the mirror of the preceding BaseURL; it will be serving the segments when the preceding BaseURL is generating 404s and vice-versa.
 
 ### Example Test URL:
-http://vm2.dashif.org/livesim-dev/baseurl_u10_d20/baseurl_d10_u20/periods_10/testpic_2s/Manifest.mpd
+http://livesim.dashif.org/livesim-dev/baseurl_u10_d20/baseurl_d10_u20/periods_10/testpic_2s/Manifest.mpd
