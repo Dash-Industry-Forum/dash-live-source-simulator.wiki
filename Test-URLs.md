@@ -27,7 +27,7 @@ All urls work with *https* as well in which case internal URLs in the MPD also u
 
 *New period every 1 min (60 times/hour) with period-continuity signaled*
 
-    http://livesim.dashif.org/livesim/periods_20/continuous_1/testpic_2s/Manifest.mpd
+    http://livesim.dashif.org/livesim/periods_60/continuous_1/testpic_2s/Manifest.mpd
 
 *SCTE35 Ad Splice cues 2 times per minute*
 
