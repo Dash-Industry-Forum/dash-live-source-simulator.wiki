@@ -1,3 +1,6 @@
+* 1.6.0 - Dec. 18, 2018: Support for SegmentTimeline with Number, added suggestedPresentationDelay,
+          propagates default-sample-duration from trex and tfhd, and can now generate sidx boxes.
+* 1.5.1 - June 3, 2018: Fix: Removed timeShiftBufferDepth in start-over case.
 * 1.5 - May 17, 2018: Added support for thumbnails and start-over use case.
 * 1.4 - Sep. 29, 2016: Added support for * Added support for xlink periods, early-terminated periods, SegmentTimeLine manifest generation, ad insertion, ntp and sntp UTC timing methods, availabilityTimeOffset, MPD callback, and added tools for CEA-608 insertion into DASH source. There were also minor bug fixes.
 * 1.3 - Oct. 13, 2015: Added support for continuous periods (continuous_1) and https protocol fo`r BaseURL & UTCTiming. Moved some configuration to mod_wsgi. Also gave the stand-alone wsgi server command-line configuration.
