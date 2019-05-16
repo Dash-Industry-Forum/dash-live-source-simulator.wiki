@@ -103,7 +103,7 @@ All urls work with *https* as well in which case internal URLs in the MPD also u
 
 *Startover interval form now - 20s to now + 20s. $Number$ manifest*
 
-    https://livesim.dashif.org/livesim/segtimeline_1/startrel_-20/stoprel_20/timeoffset_0/testpic_2s/Manifest.mpd
+    https://livesim.dashif.org/livesim/startrel_-20/stoprel_20/timeoffset_0/testpic_2s/Manifest.mpd
 
 
 
