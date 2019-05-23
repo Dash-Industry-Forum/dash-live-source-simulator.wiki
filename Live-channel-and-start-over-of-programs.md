@@ -18,9 +18,9 @@ We can thus introduce new relative startTime and stopTime values in the URL to t
 
 A few example URLs are:
 
-https://vm2.dashif.org/livesim-dev/startrel_-60/stoprel_-20/timeoffset_0/testpic_2s/Manifest.mpd
+https://livesim.dashif.org/livesim-dev/startrel_-60/stoprel_-20/timeoffset_0/testpic_2s/Manifest.mpd
 
-https://vm2.dashif.org/livesim-dev/startrel_-20/stoprel_20/timeoffset_0/testpic_2s/Manifest.mpd
+https://livesim.dashif.org/livesim-dev/startrel_-20/stoprel_20/timeoffset_0/testpic_2s/Manifest.mpd
 
 These URLs both point to 40s time slice of a live channel, but the first one is all in the past (-60s, -20s) relative now, while the second is still ongoing (-20s, 20).
 
@@ -28,13 +28,13 @@ The timeoffset_0 is a parameter introduced to keep the reference media time 1970
 
 The URLs above return DASH MPDs using $Number$, but the corresponding  MPDs with SegmentTimeline are also available:
 
-https://vm2.dashif.org/livesim/segtimeline_1/startrel_-60/stoprel_-20/timeoffset_0/testpic_2s/Manifest.mpd
+https://livesim.dashif.org/livesim/segtimeline_1/startrel_-60/stoprel_-20/timeoffset_0/testpic_2s/Manifest.mpd
 
-https://vm2.dashif.org/livesim/segtimeline_1/startrel_-20/stoprel_20/timeoffset_0/testpic_2s/Manifest.mpd
+https://livesim.dashif.org/livesim/segtimeline_1/startrel_-20/stoprel_20/timeoffset_0/testpic_2s/Manifest.mpd
 
 ## Expected player behaviour
 
-The expected player behaviour is that the player should play these assets without problem. 
+The expected player behaviour is that the player should play these assets without problem.
 
 The content in the past is essentially a VoD asset and should play as such with a full scrub bar of 40s (may be 42s or similar depending on when the relative manifest was fetched)
 

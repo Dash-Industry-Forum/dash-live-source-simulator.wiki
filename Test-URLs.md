@@ -1,4 +1,4 @@
-Here are some example URLs to the live simulator running on the the DASH-IF server vm2.dashif.org.
+Here are some example URLs to the live simulator running on the the DASH-IF server livesim.dashif.org.
 All urls work with *https* as well in which case internal URLs in the MPD also use the https protocol.
 
 *Basic 24/7 ($Number$-template)* 

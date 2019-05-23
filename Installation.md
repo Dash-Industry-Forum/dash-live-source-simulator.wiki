@@ -88,8 +88,8 @@ The content is not relevant.
 The CORS support for the header Date must be supported.
 
 ### Sample content and configurations
-Sample content is available at [http://vm2.dashif.org/dash/vod/](http://vm2.dashif.org/dash/vod/).
-Sample configurations are available at [http://vm2.dashif.org/dash/vod_configs/](http://vm2.dashif.org/dash/vod_configs/)
+Sample content is available at [http://livesim.dashif.org/dash/vod/](http://livesim.dashif.org/dash/vod/).
+Sample configurations are available at [http://livesim.dashif.org/dash/vod_configs/](http://livesim.dashif.org/dash/vod_configs/)
 
 ### Test server
-DASH-IF is hosting a server as http://vm2.dashif.org, see [test URLs](./Test-URLs).
+DASH-IF is hosting a server as http://livesim.dashif.org, see [test URLs](./Test-URLs).
