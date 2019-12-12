@@ -1,3 +1,6 @@
+* 1.7.0 - Dec. 12 2019: Added two more UTCTiming modes, new mode
+segmtimelineloss, query-strings are neglected, possible session time limit and
+id via redirect, fixed bug in segmenttimeline wraparound.
 * 1.6.0 - Dec. 18, 2018: Support for SegmentTimeline with Number, added suggestedPresentationDelay,
           propagates default-sample-duration from trex and tfhd, and can now generate sidx boxes.
 * 1.5.1 - June 3, 2018: Fix: Removed timeShiftBufferDepth in start-over case.
