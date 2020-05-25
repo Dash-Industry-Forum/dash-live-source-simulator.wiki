@@ -105,21 +105,14 @@ All urls work with *https* as well in which case internal URLs in the MPD also u
 
     https://livesim.dashif.org/livesim/startrel_-20/stoprel_20/timeoffset_0/testpic_2s/Manifest.mpd
 
-
-### dev
-A development version of the live server is running. It may use a later development version and not the latest from master branch. It is accessible as
-
-     http://livesim.dashif.org/livesim-dev/...
-
-It may have different features than the master version
-
-### chunked segments
-There is a special branch for generating content with CMAF chunks and delivering them over HTTP/1.1 Chunked Transfer Encoding. There is also a separate livesim instance that runs this version.
+### Low-latency and chunked segments
+Livesim can chunk segments on the fly and deliver them over HTTP/1.1 Chunked Transfer Encoding.
+This is triggered by specifying the `chunkdur` parameter.
 The following stream has 8s segments with 1s chunks.
 
-    https://livesim.dashif.org/livesim-chunked/chunkdur_1/ato_7/testpic4_8s/Manifest300.mpd
+    https://livesim.dashif.org/livesim/chunkdur_1/ato_7/testpic4_8s/Manifest300.mpd
 
 The 1s chunk is set by `chunkdur_1`, which accepts floating number so 0.5s chunk duration is possible.
 
 ## Domain change
-The old domain vm2.dashif.org is being deprecated and replaced by livesim.dashif.org.
+The old domain vm2.dashif.org has been deprecated and replaced by livesim.dashif.org.
