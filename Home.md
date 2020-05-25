@@ -273,16 +273,16 @@ The complete list of options available is
 * continuous - *signal continous periods*
 * segtimeline - *MPD using SegmentTimeline with \$Time\$*
 * segtimelinenr - *MPD using SegmentTimeline with \$Number\$*
-baseurl - *add more URLs*
-peroff - *period offset*
-scte35 - *add SCTE-35 ad messages every minute*
-utc - *add one or more UTC Timing signals*
-snr - *set segment StartNumber*
-ato - *availabilityOffset in seconds or 'inf'*
-chunkdur - *chunk duration in seconds for low-latency DASH*
-spd - *suggestedPresentationDelay*
-sidx - *insert sidx in each segment*
-segtimelineloss - *introduce lost segments in SegmentTimeline MPD*
+* baseurl - *add more URLs*
+* peroff - *period offset*
+* scte35 - *add SCTE-35 ad messages every minute*
+* utc - *add one or more UTC Timing signals*
+* snr - *set segment StartNumber*
+* ato - *availabilityOffset in seconds or 'inf'*
+* chunkdur - *chunk duration in seconds for low-latency DASH*
+* spd - *suggestedPresentationDelay*
+* sidx - *insert sidx in each segment*
+* segtimelineloss - *introduce lost segments in SegmentTimeline MPD*
 
 Internal parts set by the server in initial HTTP redirect:
 
