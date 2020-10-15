@@ -1,11 +1,12 @@
 ## DASH-IF installation
 
-The DASH live source simulator can be run using wsgi or mod_python.
-It is recommended to use mod_wsgi and Apache. However, wsgi is cross-platform and should work with nginx as well.
+The DASH live source simulator is a web service and is run using wsgi.
+Since wsgi is cross-platform it should work with multiple HTTP servers like Apache and nginx. The DASH-IF instance at
+https://livesim.dashif.org is run using Apache in AWS.
 For local testing, it is also possible to run the wsgi server itself by calling the script `tools/run_wsgi_server.sh`.
 
 ### Requirements:
-Python 2.6 or 2.7, Apache2 with mod_wsgi or mod_python (can also be run without Apache, or with nginx).
+Python 3.6 or later, Apache2 with mod_wsgi or mod_python (can also be run without Apache, or with nginx).
 
 ### Configuration for server static files (VoD mode)
 
@@ -33,16 +34,14 @@ As seen in the example file provided in this directory, `VOD_CONF_DIR` and `CONT
 and the path to the directory containing the `dashlivesim` package and the Python module `mod_wsgi/mod_dashlivesim.py`
 must be specified.
 
-### Setup for Apache2 with mod_python
-This is the old way of setting up the simulator with Apache.
-Once mod\_python has been installed, there needs to be a config file similar to the `mod_python_livesim.conf` file,
-that is provided in this directory. For CentOS, it is installed as `/etc/httpd/conf.d/mod_python_dashlivesim.conf`.
+### Setup for Apache2
+For Apache2, the mod_wsgi module is needed. You also then need configure paths to use the code, e.g.
+using a file `mod_wsgi_dashlivesim" in `/etc/httpd/conf.d/` with content like:
 
-It points to the where the dashlivesim package is installed.
-
-The paths for content and vod configurations are specified in `dashlivesim/mod_python/mod_dashlivesim.py` itself,
-so either this file must be changed or the vod\_configs stored in `/var/www/dash-live/vod_configs` and the content in
-`/var/www/dash-live/content`.
+    SGIScriptAlias /livesim /usr/local/bin/mod_wsgi/dashlivesim/mod_wsgi/mod_dashlivesim.py
+    WSGIPythonPath /usr/local/bin/mod_wsgi
+    setEnv VOD_CONF_DIR /var/www/html/dash/vod_configs
+    setEnv CONTENT_ROOT /var/www/html/dash/vod
 
 
 ### Setup for a local wsgi server
